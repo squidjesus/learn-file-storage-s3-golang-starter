@@ -44,7 +44,7 @@ func (cfg *apiConfig) handlerUploadThumbnail(w http.ResponseWriter, r *http.Requ
 		return
 	}
 	defer file.Close()
-	mediaType := r.Header.Get("Content-Type")
+	mediaType := header.Header.Get("Content-Type")
 
 	// Read image data into a byte slice
 	imgDat, err := io.ReadAll(file)
